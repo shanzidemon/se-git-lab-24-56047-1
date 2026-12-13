@@ -1,0 +1,7 @@
+T-01: Bank Manager Login
+
+As a Bank Manager, I want to log in with my username and password so that I can access my dashboard.
+
+Acceptance Criteria:
+1. Valid credentials open the Bank Manager dashboard.
+2. Invalid or empty credentials block login and show an error.
