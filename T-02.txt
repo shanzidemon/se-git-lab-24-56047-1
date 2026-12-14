@@ -1,0 +1,7 @@
+T-02: View Bank Daily Transaction Summary
+
+As a Bank Manager, I want to view all branches' daily transaction summary so that I can monitor overall banking activity.
+
+Acceptance Criteria:
+1. Show all branches' transaction count, total deposits and total withdrawals for the selected date.
+2. If no transactions exist, show zero totals and "No transactions found".
